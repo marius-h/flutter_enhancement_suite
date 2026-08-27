@@ -1,0 +1,579 @@
+{
+  "Import the Material package": {
+    "prefix": "fimpmat",
+    "body": [
+      "import 'package:flutter/material.dart';"
+    ],
+    "description": "Import the Material package"
+  },
+  "Import the Cupertino package": {
+    "prefix": "fimpcup",
+    "body": [
+      "import 'package:flutter/cupertino.dart';"
+    ],
+    "description": "Import the Cupertino package"
+  },
+  "New BehaviorSubject with Stream": {
+    "prefix": "fsubj",
+    "body": [
+      "final _${1:NAME}Subject = BehaviorSubject<${2:TYPE}>();",
+      "Stream<${2:TYPE}> get ${1:NAME} => _${1:NAME}Subject.stream;"
+    ],
+    "description": "New BehaviorSubject with Stream"
+  },
+  "New Hook widget": {
+    "prefix": "hook",
+    "body": [
+      "class ${1:NAME} extends HookWidget {",
+      "  const ${1:NAME}({Key? key\\}) : super(key: key);",
+      "  ",
+      "  @override",
+      "  Widget build(BuildContext context) {",
+      "    $0",
+      "  \\}",
+      "\\}"
+    ],
+    "description": "New Hook widget"
+  },
+  "New useAnimation function": {
+    "prefix": "uAnim",
+    "body": [
+      "useAnimation<${1:T}>(${2:animation})"
+    ],
+    "description": "New useAnimation function"
+  },
+  "New useAnimationController function": {
+    "prefix": "uAnimCont",
+    "body": [
+      "useAnimationController({",
+      "  ${1:duration}, ",
+      "  debugLabel, ",
+      "  initialValue: 0, ",
+      "  lowerBound: 0, ",
+      "  upperBound: 1, ",
+      "  vsync, ",
+      "  animationBehavior: AnimationBehavior.normal, ",
+      "  keys, ",
+      "\\}) "
+    ],
+    "description": "New useAnimationController function"
+  },
+  "New useContext function": {
+    "prefix": "uContext",
+    "body": [
+      "useContext()"
+    ],
+    "description": "New useContext function"
+  },
+  "New useEffect function": {
+    "prefix": "uEffect",
+    "body": [
+      "useEffect(() {",
+      "  $0",
+      "\\})"
+    ],
+    "description": "New useEffect function"
+  },
+  "New useFuture function": {
+    "prefix": "uFuture",
+    "body": [
+      "useFuture(${1:future})"
+    ],
+    "description": "New useFuture function"
+  },
+  "New useListenable function": {
+    "prefix": "uListenable",
+    "body": [
+      "useListenable(${1:listenable})"
+    ],
+    "description": "New useListenable function"
+  },
+  "New useMemoized function": {
+    "prefix": "uMem",
+    "body": [
+      "useMemoized(() {",
+      "  $0",
+      "\\})"
+    ],
+    "description": "New useMemoized function"
+  },
+  "New useState function": {
+    "prefix": "uState",
+    "body": [
+      "useState(${1:initialData})"
+    ],
+    "description": "New useState function"
+  },
+  "New useStream function": {
+    "prefix": "uStream",
+    "body": [
+      "useStream(${1:stream})"
+    ],
+    "description": "New useStream function"
+  },
+  "New useValueChanged function": {
+    "prefix": "uValChanged",
+    "body": [
+      "useValueChanged(${1:value}, (oldValue, oldResult) {",
+      "  $0      ",
+      "\\})"
+    ],
+    "description": "New useValueChanged function"
+  },
+  "New useValueListenable function": {
+    "prefix": "uValListenable",
+    "body": [
+      "useValueListenable(${1:valueListenable})"
+    ],
+    "description": "New useValueListenable function"
+  },
+  "New useValueNotifier function": {
+    "prefix": "uValNotifier",
+    "body": [
+      "useValueNotifier(${1:initialData})"
+    ],
+    "description": "New useValueNotifier function"
+  },
+  "New AnimatedBuilder widget": {
+    "prefix": "fanimbuilder",
+    "body": [
+      "AnimatedBuilder(",
+      "  animation: ${1:animationController},",
+      "  child: ${2:childWidget},",
+      "  builder: (BuildContext context, Widget child) {",
+      "    return ${3:buildWidget};",
+      "  \\},",
+      ")$0"
+    ],
+    "description": "New AnimatedBuilder widget"
+  },
+  "New AspectRatio widget": {
+    "prefix": "faspratio",
+    "body": [
+      "AspectRatio(",
+      "  aspectRatio: ${1:aspectRatio},",
+      "  child: ${2:child},",
+      ")$0"
+    ],
+    "description": "New AspectRatio widget"
+  },
+  "New Center widget": {
+    "prefix": "fcent",
+    "body": [
+      "Center(child: ${1:child})$0"
+    ],
+    "description": "New Center widget"
+  },
+  "New Column widget": {
+    "prefix": "fcol",
+    "body": [
+      "Column(",
+      "  children: <Widget>[",
+      "    ${1:children}",
+      "  ],",
+      ")$0"
+    ],
+    "description": "New Column widget"
+  },
+  "New Container widget": {
+    "prefix": "fcont",
+    "body": [
+      "Container(",
+      "  child: ${1:child},",
+      ")$0"
+    ],
+    "description": "New Container widget"
+  },
+  "Create a CustomClipper widget": {
+    "prefix": "fcustomclipper",
+    "body": [
+      "class ${1:name}Clipper extends CustomClipper<Path> {",
+      "    ",
+      "  @override",
+      "  Path getClip(Size size) {",
+      "    // TODO: implement getClip",
+      "  \\}",
+      "",
+      "  @override",
+      "  bool shouldReclip(CustomClipper<Path> oldClipper) {",
+      "    // TODO: implement shouldReclip",
+      "  \\}",
+      "\\}"
+    ],
+    "description": "Create a CustomClipper widget"
+  },
+  "Create a CustomPainter widget": {
+    "prefix": "fcustompainter",
+    "body": [
+      "class ${1:name}Painter extends CustomPainter {",
+      "",
+      "  @override",
+      "  void paint(Canvas canvas, Size size) {",
+      "    // TODO: implement paint",
+      "  \\}",
+      "  ",
+      "  @override",
+      "  bool shouldRepaint(${1:name}Painter oldDelegate) {",
+      "    // TODO: implement shouldRepaint",
+      "  \\}",
+      "  ",
+      "  @override",
+      "  bool shouldRebuildSemantics(${1:name}Painter oldDelegate) {",
+      "    // TODO: implement shouldRebuildSemantics",
+      "  \\}",
+      "\\}"
+    ],
+    "description": "Create a CustomPainter widget"
+  },
+  "New CustomScrollView widget": {
+    "prefix": "fcustomscroll",
+    "body": [
+      "CustomScrollView(",
+      "  slivers: <Widget>[",
+      "    ${1:childWidget},",
+      "  ],",
+      ")$0"
+    ],
+    "description": "New CustomScrollView widget"
+  },
+  "New EdgeInsets.all widget": {
+    "prefix": "finall",
+    "body": [
+      "EdgeInsets.all(${1:8})$0"
+    ],
+    "description": "New EdgeInsets.all widget"
+  },
+  "New EdgeInsets.only widget": {
+    "prefix": "finonly",
+    "body": [
+      "EdgeInsets.only(${1:value})$0"
+    ],
+    "description": "New EdgeInsets.only widget"
+  },
+  "New EdgeInsets.symmetric widget": {
+    "prefix": "finsym",
+    "body": [
+      "EdgeInsets.symmetric(vertical: ${1:8}, horizontal: ${2:8})$0"
+    ],
+    "description": "New EdgeInsets.symmetric widget"
+  },
+  "New EdgeInsets.symmetric horizontally widget": {
+    "prefix": "finsym",
+    "body": [
+      "EdgeInsets.symmetric(horizontal: ${1:8})$0"
+    ],
+    "description": "New EdgeInsets.symmetric horizontally widget"
+  },
+  "New EdgeInsets.symmetric vertically widget": {
+    "prefix": "finsym",
+    "body": [
+      "EdgeInsets.symmetric(vertical: ${1:8})$0"
+    ],
+    "description": "New EdgeInsets.symmetric vertically widget"
+  },
+  "New Expanded widget": {
+    "prefix": "fexp",
+    "body": [
+      "Expanded(child: ${1:null})$0"
+    ],
+    "description": "New Expanded widget"
+  },
+  "New FutureBuilder widget": {
+    "prefix": "ffuturebuilder",
+    "body": [
+      "FutureBuilder(",
+      "  future: ${1:future},",
+      "  initialData: ${2:initialValue},",
+      "  builder: (BuildContext context, AsyncSnapshot snapshot) {",
+      "    if (snapshot.hasData) {",
+      "      if (snapshot.data != null) {",
+      "        return ${3:widget};",
+      "      \\} else {",
+      "        return CircularProgressIndicator();",
+      "      \\}",
+      "    \\}",
+      "  \\}  ",
+      "),"
+    ],
+    "description": "New FutureBuilder widget"
+  },
+  "New Icon widget": {
+    "prefix": "ficon",
+    "body": [
+      "Icon(${1:Icons}.${2:clear})$0"
+    ],
+    "description": "New Icon widget"
+  },
+  "New LayoutBuilder widget": {
+    "prefix": "flayoutbuilder",
+    "body": [
+      "LayoutBuilder(",
+      "  builder: (BuildContext context, BoxConstraints constraints) {",
+      "    return ${1:widget};",
+      "  \\},",
+      ")$0"
+    ],
+    "description": "New LayoutBuilder widget"
+  },
+  "New ListView.builder widget": {
+    "prefix": "flistvbuilder",
+    "body": [
+      "ListView.builder(",
+      "  itemCount: ${1:future},",
+      "  itemBuilder: (BuildContext context, int index) {",
+      "    return ${2:widget};",
+      "  \\},",
+      ")$0"
+    ],
+    "description": "New ListView.builder widget"
+  },
+  "New OrientationBuilder widget": {
+    "prefix": "forientbuilder",
+    "body": [
+      "OrientationBuilder(",
+      "  builder: (BuildContext context, Orientation orientation) {",
+      "    return GridView.count(",
+      "      // Create a grid with 2 columns in portrait mode",
+      "      // or 3 columns in landscape mode.",
+      "      crossAxisCount: orientation == Orientation.portrait ? 2 : 3,",
+      "    );",
+      "  \\},",
+      ");"
+    ],
+    "description": "New OrientationBuilder widget"
+  },
+  "New Row widget": {
+    "prefix": "frow",
+    "body": [
+      "Row(",
+      "  children: <Widget>[",
+      "    ${1:children}",
+      "  ],",
+      ")"
+    ],
+    "description": "New Row widget"
+  },
+  "New Scaffold widget": {
+    "prefix": "fscaffold",
+    "body": [
+      "Scaffold(",
+      "  body: ${1:bodyWidget},",
+      ")$0"
+    ],
+    "description": "New Scaffold widget"
+  },
+  "New Scaffold widget with AppBar": {
+    "prefix": "fscaffoldab",
+    "body": [
+      "Scaffold(",
+      "  appBar: AppBar(",
+      "    title: Text('${1:appbarTitle}'),",
+      "  ),",
+      "  body: ${2:bodyWidget}",
+      ")$0"
+    ],
+    "description": "New Scaffold widget with AppBar"
+  },
+  "New Scaffold widget with AppBar & Bottom Nav Bar": {
+    "prefix": "fscaffoldabbn",
+    "body": [
+      "int _index = 0; // TODO: make sure this is outside build(), otherwise every setState will change the value back to 0 ",
+      "",
+      "Scaffold(",
+      "  appBar: AppBar(",
+      "    title: Text('${1:appbarTitle}'),",
+      "  ),",
+      "  body: Center(",
+      "    child: Container(",
+      "      child: Text('You are looking at the message for bottom navigation item \\$_index'),",
+      "    ),",
+      "  ),",
+      "  bottomNavigationBar: BottomNavigationBar(",
+      "    onTap: (tappedItemIndex) => setState(() {",
+      "      _index = tappedItemIndex;",
+      "    \\}),",
+      "    currentIndex: _index,",
+      "    items: [",
+      "      BottomNavigationBarItem(icon: Icon(Icons.av_timer), title: Text('${2:navBarItem1Text}')),",
+      "      BottomNavigationBarItem(icon: Icon(Icons.add), title: Text('${3:navBarItem2Text}'))",
+      "    ],",
+      "  ),",
+      ")$0"
+    ],
+    "description": "New Scaffold widget with AppBar & Bottom Nav Bar"
+  },
+  "New Scaffold widget with AppBar and Fab": {
+    "prefix": "fscaffoldabfab",
+    "body": [
+      "int _index = 0; // TODO: make sure this is outside build(), otherwise every setState will chage the value back to 0 ",
+      "",
+      "Scaffold(",
+      "  appBar: AppBar(",
+      "    title: Text('${1:appbarTitle}'),",
+      "  ),",
+      "  body: Center(",
+      "    child: Container(",
+      "      child: Text('You tapped the FAB \\$_index times'),",
+      "    ),",
+      "  ),",
+      "  floatingActionButton: FloatingActionButton(",
+      "    onPressed: () => setState(() {",
+      "      _index++;",
+      "    \\}),",
+      "    tooltip: 'Increment Counter',",
+      "    child: Icon(Icons.add),",
+      "  ),",
+      "  floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,",
+      ")$0"
+    ],
+    "description": "New Scaffold widget with AppBar and Fab"
+  },
+  "New Scaffold widget with AppBar, Fab and Bottom Nav Bar": {
+    "prefix": "fscaffoldall",
+    "body": [
+      "int _index = 0; // TODO: make sure this is outside build(), otherwise every setState will chage the value back to 0 ",
+      "",
+      "Scaffold(",
+      "  appBar: AppBar(",
+      "    title: Text('${1:appbarTitle}'),",
+      "  ),",
+      "  body: Center(",
+      "    child: Container(",
+      "      child: Text('You are looking at the message for bottom navigation item \\$_index'),",
+      "    ),",
+      "  ),",
+      "  bottomNavigationBar: BottomNavigationBar(",
+      "    onTap: (tappedItemIndex) => setState(() {",
+      "      _index = tappedItemIndex;",
+      "    \\}),",
+      "    currentIndex: _index,",
+      "    items: [",
+      "      BottomNavigationBarItem(icon: Icon(Icons.av_timer), title: Text('${2:navBarItem1Text}')),",
+      "      BottomNavigationBarItem(icon: Icon(Icons.add), title: Text('${3:navBarItem2Text}'))",
+      "    ],",
+      "  ),",
+      "  floatingActionButton: FloatingActionButton(",
+      "    child: Icon(Icons.clear),",
+      "    onPressed: () => setState(() {",
+      "      _index = 0;",
+      "    \\}),",
+      "    tooltip: 'Reset Navigation Index',",
+      "  ),",
+      "  floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,",
+      ")$0"
+    ],
+    "description": "New Scaffold widget with AppBar, Fab and Bottom Nav Bar"
+  },
+  "New Dialog widget": {
+    "prefix": "fdialog",
+    "body": [
+      "showDialog<void>(",
+      "  context: ${1:context},",
+      "  barrierDismissible: ${2:barrierDismissible}, // false = user must tap button, true = tap outside dialog",
+      "  builder: (BuildContext dialogContext) {",
+      "    return AlertDialog(",
+      "      title: Text('${3:title}'),",
+      "      content: Text('${4:dialogBody}'),",
+      "      actions: <Widget>[",
+      "        FlatButton(",
+      "          child: Text('${5:buttonText}'),",
+      "          onPressed: () {",
+      "            Navigator.of(dialogContext).pop(); // Dismiss alert dialog",
+      "          \\},",
+      "        ),",
+      "      ],",
+      "    );",
+      "  \\},",
+      ");"
+    ],
+    "description": "New Dialog widget"
+  },
+  "New SingleChildScrollView widget": {
+    "prefix": "fsinglechildsc",
+    "body": [
+      "SingleChildScrollView(",
+      "  controller: ${1:controller}, // Optional",
+      "  child: ${2:widget},",
+      ")$0"
+    ],
+    "description": "New SingleChildScrollView widget"
+  },
+  "New SizedBox widget": {
+    "prefix": "fsb",
+    "body": [
+      "SizedBox(width: ${1:0}, height: ${2:0})$0"
+    ],
+    "description": "New SizedBox widget"
+  },
+  "New SizedBox by height widget": {
+    "prefix": "fsbh",
+    "body": [
+      "SizedBox(height: ${1:0})$0"
+    ],
+    "description": "New SizedBox by height widget"
+  },
+  "New SizedBox by width widget": {
+    "prefix": "fsbw",
+    "body": [
+      "SizedBox(width: ${1:0})$0"
+    ],
+    "description": "New SizedBox by width widget"
+  },
+  "New StatefulBuilder widget": {
+    "prefix": "fstfulbuilder",
+    "body": [
+      "StatefulBuilder(",
+      "  builder: (BuildContext context, StateSetter setState) {",
+      "    return ${1:widget}",
+      "  \\},",
+      ")$0"
+    ],
+    "description": "New StatefulBuilder widget"
+  },
+  "New StreamBuilder widget": {
+    "prefix": "fstreambuilder",
+    "body": [
+      "StreamBuilder(",
+      "  stream: ${1:stream}, ",
+      "  builder: (BuildContext context, AsyncSnapshot snapshot) {",
+      "    if(snapshot.hasError) {",
+      "      return ${2:ERRORWIDGET}; ",
+      "    \\}  ",
+      "    switch (snapshot.connectionState) {",
+      "      case ConnectionState.none: ",
+      "        return ${3:ConnectionNone};",
+      "      case ConnectionState.waiting: ",
+      "        return ${4:ConnectionWaiting};",
+      "      case ConnectionState.active: ",
+      "        return ${5:ConnectionActive};",
+      "      case ConnectionState.done: ",
+      "        return ${6:ConnectionDone};",
+      "    \\}",
+      "    return null;",
+      "  \\},",
+      "),"
+    ],
+    "description": "New StreamBuilder widget"
+  },
+  "New Text widget": {
+    "prefix": "ftext",
+    "body": [
+      "Text('${1:text}')"
+    ],
+    "description": "New Text widget"
+  },
+  "New MediaQuery by width widget": {
+    "prefix": "fmedqw",
+    "body": [
+      "MediaQuery.of(context).size.width"
+    ],
+    "description": "New MediaQuery by width widget"
+  },
+  "New MediaQuery by height widget": {
+    "prefix": "fmedqh",
+    "body": [
+      "MediaQuery.of(context).size.height"
+    ],
+    "description": "New MediaQuery by height widget"
+  }
+}

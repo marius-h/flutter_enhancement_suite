@@ -1,0 +1,200 @@
+{
+  "Dart 'var' variable": {
+    "prefix": "var",
+    "body": [
+      "var ${1:variableName};"
+    ],
+    "description": "Dart 'var' variable"
+  },
+  "Dart 'final' variable": {
+    "prefix": "final",
+    "body": [
+      "final ${1:type} ${2:variableName} = $0;"
+    ],
+    "description": "Dart 'final' variable"
+  },
+  "Dart 'const' variable": {
+    "prefix": "const",
+    "body": [
+      "const ${1:type} ${2:variableName} = $0;"
+    ],
+    "description": "Dart 'const' variable"
+  },
+  "Dart public instance variable": {
+    "prefix": "invar",
+    "body": [
+      "${1:dynamic} ${2:variableName};"
+    ],
+    "description": "Dart public instance variable"
+  },
+  "Dart private instance variable": {
+    "prefix": "prinvar",
+    "body": [
+      "${1:dynamic} _${2:variableName};"
+    ],
+    "description": "Dart private instance variable"
+  },
+  "Dart public method": {
+    "prefix": "mt",
+    "body": [
+      "${1:void} ${2:methodName}(${3:param}) ${4:async} {",
+      "  $0",
+      "\\}",
+      "  "
+    ],
+    "description": "Dart public method"
+  },
+  "Dart private method": {
+    "prefix": "prmt",
+    "body": [
+      "${1:void} _${2:methodName}(${3:param}) ${4:async} {",
+      "  $0",
+      "\\}",
+      "  "
+    ],
+    "description": "Dart private method"
+  },
+  "Dart public arrow function": {
+    "prefix": "arr",
+    "body": [
+      "${1:Object} ${2:methodName}(${3:param}) ${4:async} => $0;",
+      "  "
+    ],
+    "description": "Dart public arrow function"
+  },
+  "Dart private arrow function": {
+    "prefix": "prarr",
+    "body": [
+      "${1:Object} _${2:methodName}(${3:param}) ${4:async} => $0;",
+      "  "
+    ],
+    "description": "Dart private arrow function"
+  },
+  "Dart named constructor": {
+    "prefix": "nconst",
+    "body": [
+      "${1:CLASS}.${2:constName}($0);"
+    ],
+    "description": "Dart named constructor"
+  },
+  "Dart optional constructor": {
+    "prefix": "oconst",
+    "body": [
+      "${1:CLASS}({$0\\});"
+    ],
+    "description": "Dart optional constructor"
+  },
+  "Dart 'List' collection": {
+    "prefix": "list",
+    "body": [
+      "List<${1:dynamic}> ${2:listName}"
+    ],
+    "description": "Dart 'List' collection"
+  },
+  "Dart 'Map' collection": {
+    "prefix": "map",
+    "body": [
+      "Map<${1:dynamic}, ${2:dynamic}> ${3:mapName}"
+    ],
+    "description": "Dart 'Map' collection"
+  },
+  "Dart 'Set' collection": {
+    "prefix": "set",
+    "body": [
+      "Set<${1:dynamic}> ${2:setName}"
+    ],
+    "description": "Dart 'Set' collection"
+  },
+  "Dart getter arrow function": {
+    "prefix": "getarr",
+    "body": [
+      "${1:dynamic} get ${2:name} => ${3:returnValue};",
+      "  "
+    ],
+    "description": "Dart getter arrow function"
+  },
+  "Dart 'import as'": {
+    "prefix": "impas",
+    "body": [
+      "import '${1:packageName}' as ${2:alias};"
+    ],
+    "description": "Dart 'import as'"
+  },
+  "Dart 'import show'": {
+    "prefix": "impshow",
+    "body": [
+      "import '${1:packageName}' show ${2:member};"
+    ],
+    "description": "Dart 'import show'"
+  },
+  "Dart 'import deffered as'": {
+    "prefix": "impdeff",
+    "body": [
+      "import '${1:packageName}' deferred as ${2:alias};"
+    ],
+    "description": "Dart 'import deffered as'"
+  },
+  "Dart 'import hide'": {
+    "prefix": "imphide",
+    "body": [
+      "import '${1:packageName}' hide ${2:excludedMember};"
+    ],
+    "description": "Dart 'import hide'"
+  },
+  "Dart 'export hide'": {
+    "prefix": "exphide",
+    "body": [
+      "export '${1:file}' hide ${2:excludedMember};"
+    ],
+    "description": "Dart 'export hide'"
+  },
+  "Dart 'export show'": {
+    "prefix": "expshow",
+    "body": [
+      "export '${1:file}' show ${2:member};"
+    ],
+    "description": "Dart 'export show'"
+  },
+  "Dart switch statement": {
+    "prefix": "switch case",
+    "body": [
+      "switch(${1:var}) {",
+      "  case ${2:case}:",
+      "    ${3:action}",
+      "    break;",
+      "  default:",
+      "\\}",
+      "  "
+    ],
+    "description": "Dart switch statement"
+  },
+  "Dart if statement": {
+    "prefix": "if",
+    "body": [
+      "if (${1:condition}) {",
+      "  $0",
+      "\\}  "
+    ],
+    "description": "Dart if statement"
+  },
+  "Dart if/else statement": {
+    "prefix": "if else",
+    "body": [
+      "if (${1:condition}) {",
+      "  $0",
+      "\\} else {",
+      "  $0",
+      "\\}"
+    ],
+    "description": "Dart if/else statement"
+  },
+  "Dart main method": {
+    "prefix": "main",
+    "body": [
+      "main() {",
+      "  $0",
+      "\\}"
+    ],
+    "description": "Dart main method"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "name": "flutter-enhancement-suite",
+  "displayName": "Flutter Enhancement Suite",
+  "description": "Simplify pubspec.yaml management, auto-complete pub packages & view package's changelogs and documentation. Boost your workflow with parameter name and variable type hints, widget creation & extraction, snippets, and icon previews.",
+  "version": "1.7.1",
+  "publisher": "mariushoefler",
+  "license": "Apache-2.0",
+  "icon": "resources/logo.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marius-h/flutter_enhancement_suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marius-h/flutter_enhancement_suite/issues"
+  },
+  "homepage": "https://github.com/marius-h/flutter_enhancement_suite#readme",
+  "categories": [
+    "Programming Languages",
+    "Snippets",
+    "Other"
+  ],
+  "keywords": [
+    "flutter",
+    "dart",
+    "pubspec",
+    "pub.dev",
+    "snippets"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onLanguage:dart",
+    "onLanguage:yaml",
+    "workspaceContains:**/pubspec.yaml"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "flutterEnhancementSuite.newWidget",
+        "title": "New Flutter Widget…",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.extractWidgetToFile",
+        "title": "Extract Widget to File",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.runPubGet",
+        "title": "Run Pub Get",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.updateAllPackages",
+        "title": "Update All Outdated Packages",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.checkPackageUpdates",
+        "title": "Check for Package Updates",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.openPackagePage",
+        "title": "Open Package Page on pub.dev",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.reportIssue",
+        "title": "Create Bug Report",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.clearCaches",
+        "title": "Clear pub.dev Cache",
+        "category": "Flutter Enhancement Suite"
+      },
+      {
+        "command": "flutterEnhancementSuite.updatePackage",
+        "title": "Update package",
+        "category": "Flutter Enhancement Suite",
+        "enablement": "false"
+      },
+      {
+        "command": "flutterEnhancementSuite.applyRename",
+        "title": "Change visibility",
+        "category": "Flutter Enhancement Suite",
+        "enablement": "false"
+      },
+      {
+        "command": "flutterEnhancementSuite.showReferences",
+        "title": "Show references",
+        "category": "Flutter Enhancement Suite",
+        "enablement": "false"
+      },
+      {
+        "command": "flutterEnhancementSuite.showImplementations",
+        "title": "Show implementations",
+        "category": "Flutter Enhancement Suite",
+        "enablement": "false"
+      },
+      {
+        "command": "flutterEnhancementSuite.showBlame",
+        "title": "Show file history",
+        "category": "Flutter Enhancement Suite",
+        "enablement": "false"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "flutterEnhancementSuite.newWidget",
+          "group": "navigation@10",
+          "when": "explorerResourceIsFolder"
+        },
+        {
+          "command": "flutterEnhancementSuite.runPubGet",
+          "group": "7_modification@1",
+          "when": "resourceFilename == pubspec.yaml || explorerResourceIsFolder"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "flutterEnhancementSuite.extractWidgetToFile",
+          "group": "1_modification@10",
+          "when": "editorLangId == dart && editorHasSelection"
+        },
+        {
+          "command": "flutterEnhancementSuite.runPubGet",
+          "group": "1_modification@11",
+          "when": "resourceFilename == pubspec.yaml"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "flutterEnhancementSuite.updatePackage",
+          "when": "false"
+        },
+        {
+          "command": "flutterEnhancementSuite.applyRename",
+          "when": "false"
+        },
+        {
+          "command": "flutterEnhancementSuite.showReferences",
+          "when": "false"
+        },
+        {
+          "command": "flutterEnhancementSuite.showImplementations",
+          "when": "false"
+        },
+        {
+          "command": "flutterEnhancementSuite.showBlame",
+          "when": "false"
+        },
+        {
+          "command": "flutterEnhancementSuite.extractWidgetToFile",
+          "when": "editorLangId == dart"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "flutterEnhancementSuite.extractWidgetToFile",
+        "key": "ctrl+alt+e",
+        "mac": "cmd+alt+e",
+        "when": "editorTextFocus && editorLangId == dart"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "dart",
+        "path": "./snippets/dart.json"
+      },
+      {
+        "language": "dart",
+        "path": "./snippets/flutter.json"
+      }
+    ],
+    "configuration": {
+      "title": "Flutter Enhancement Suite",
+      "properties": {
+        "flutterEnhancementSuite.pubspec.completion.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-complete pub.dev packages inside pubspec.yaml."
+        },
+        "flutterEnhancementSuite.pubspec.completion.runPubGetOnInsert": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run `pub get` after a package was inserted through auto-completion."
+        },
+        "flutterEnhancementSuite.pubspec.updateChecks.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Warn about outdated packages in pubspec.yaml."
+        },
+        "flutterEnhancementSuite.pubspec.updateChecks.includePrereleases": {
+          "type": "boolean",
+          "default": false,
+          "description": "Treat pre-release versions (e.g. `2.0.0-beta.1`) as update candidates."
+        },
+        "flutterEnhancementSuite.pubspec.documentation.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a package's documentation when hovering over its name in pubspec.yaml."
+        },
+        "flutterEnhancementSuite.pubspec.changelog.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a package's changelog when hovering over its version in pubspec.yaml."
+        },
+        "flutterEnhancementSuite.parameterHints.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show parameter names next to positional arguments in Dart method calls."
+        },
+        "flutterEnhancementSuite.parameterHints.blackList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "dart.core",
+            "(fn)",
+            "(a)",
+            "(a, b)"
+          ],
+          "description": "Method signatures for which no parameter hints are shown."
+        },
+        "flutterEnhancementSuite.typeHints.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the inferred type of `var`/`final`/`const` variables as an inlay hint."
+        },
+        "flutterEnhancementSuite.typeHints.insertBeforeIdentifier": {
+          "type": "boolean",
+          "default": true,
+          "description": "Put the type hint before the variable's name instead of after it."
+        },
+        "flutterEnhancementSuite.codeLens.references.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the number of usages above Dart classes, functions and variables."
+        },
+        "flutterEnhancementSuite.codeLens.implementations.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the number of implementations above abstract Dart classes and members."
+        },
+        "flutterEnhancementSuite.codeLens.contributors.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the last code contributor above Dart declarations (requires a Git repository)."
+        },
+        "flutterEnhancementSuite.icons.gutterPreviews.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Preview icons of `flutter_vector_icons` packs in the editor gutter."
+        },
+        "flutterEnhancementSuite.icons.hoverPreviews.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Preview icons of `flutter_vector_icons` packs when hovering over them."
+        },
+        "flutterEnhancementSuite.visibilityIntentions.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Offer \"Make private\"/\"Make public\" quick fixes for Dart declarations."
+        },
+        "flutterEnhancementSuite.postfixCompletion.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Offer postfix completions such as `expr.var` in Dart files."
+        },
+        "flutterEnhancementSuite.customTemplatesPath": {
+          "type": "string",
+          "default": ".flutter_file_templates",
+          "description": "Workspace-relative folder containing custom widget file templates."
+        },
+        "flutterEnhancementSuite.github.token": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "Optional GitHub token used when fetching READMEs and changelogs. Raises the anonymous rate limit of 60 requests/hour."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "npm run sync-assets && node esbuild.js --production",
+    "compile": "npm run sync-assets && node esbuild.js",
+    "watch": "node esbuild.js --watch",
+    "sync-assets": "node scripts/sync-icons.js",
+    "generate-snippets": "node scripts/convert-live-templates.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test \"out/test/*.test.js\"",
+    "package": "npm run build && npx --yes @vscode/vsce package --no-dependencies",
+    "render-icon": "node scripts/render-icon.js"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.85.0",
+    "esbuild": "^0.21.5",
+    "typescript": "^5.5.0"
+  }
+}

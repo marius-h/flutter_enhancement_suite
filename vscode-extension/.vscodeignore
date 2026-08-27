@@ -1,0 +1,16 @@
+.vscode/**
+.vscode-test/**
+out/**
+src/**
+scripts/**
+node_modules/**
+esbuild.js
+tsconfig.json
+**/*.map
+**/*.ts
+.gitignore
+.eslintrc.json
+tsconfig.test.json
+package-lock.json
+.vscode-test/**
+*.vsix

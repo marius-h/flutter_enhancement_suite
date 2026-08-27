@@ -1,0 +1,60 @@
+# Builds, type-checks and tests the VS Code port living in `vscode-extension/`
+# and uploads the resulting .vsix as a build artifact.
+#
+# Workflow is triggered on push and pull_request events.
+
+name: Build VS Code Extension
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'vscode-extension/**'
+      - 'src/main/resources/flutter/**'
+      - 'src/main/resources/liveTemplates/**'
+      - '.github/workflows/vscode.yml'
+  pull_request:
+    paths:
+      - 'vscode-extension/**'
+      - 'src/main/resources/flutter/**'
+      - 'src/main/resources/liveTemplates/**'
+      - '.github/workflows/vscode.yml'
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: vscode-extension
+
+    steps:
+      - name: Fetch Sources
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: vscode-extension/package-lock.json
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Verify Generated Snippets Are Up To Date
+        run: |
+          npm run generate-snippets
+          git diff --exit-code -- snippets
+
+      - name: Test
+        run: npm test
+
+      - name: Package
+        run: npm run package
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vsix
+          path: vscode-extension/*.vsix
