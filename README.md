@@ -111,6 +111,15 @@ A bunch of snippets/LiveTemplates for quicker coding. Use <code>ctrl+Q</code> or
 
 <!-- Plugin description end -->
 
+## :computer:&nbsp;Editors
+
+* **IntelliJ IDEA / Android Studio** &ndash; the plugin in this repository's root.
+* **Visual Studio Code** &ndash; a complete port lives in [`vscode-extension/`](vscode-extension), including
+  pubspec autocompletion & update checks, package documentation and changelogs, parameter name and
+  variable type hints, code lenses for usages, implementations and contributors, widget creation and
+  extraction, all snippets, and icon previews. See its [README](vscode-extension/README.md) for the
+  feature-by-feature mapping.
+
 ## :arrow_down:&nbsp;How to install?
 
 You can install plugin directly from IntelliJ IDEA or Android Studio:
